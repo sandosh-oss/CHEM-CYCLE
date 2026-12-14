@@ -4,3 +4,4 @@ plotly
 reportlab
 requests
 pubchempy
+scikit-learn
