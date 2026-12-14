@@ -287,15 +287,15 @@ def create_pdf_report(inputs, top_method, chem_props):
     pdf.cell(200, 8, txt="2. PubChem Molecular, Physical & Hazard Profile", ln=True)
     pdf.set_font("Arial", '', 11)
         if chem_props:
-        for k, v in chem_props.items():
+            for k, v in chem_props.items():
             pdf.set_x(pdf.l_margin)
             pdf.multi_cell(
                 pdf.w - pdf.l_margin - pdf.r_margin,
                 7,
                 txt=safe_text(f"- {k}: {v}")
             )
-    else:
-        pdf.cell(200, 7, txt=" - Live PubChem data unavailable (Offline mode)", ln=True)
+        else:
+            pdf.cell(200, 7, txt=" - Live PubChem data unavailable (Offline mode)", ln=True)
 
     pdf.ln(4)
     pdf.set_font("Arial", 'B', 12)
