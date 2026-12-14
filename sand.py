@@ -294,8 +294,8 @@ def create_pdf_report(inputs, top_method, chem_props):
                 7,
                 txt=safe_text(f"- {k}: {v}")
             )
-     else:
-         pdf.cell(200, 7, txt=" - Live PubChem data unavailable (Offline mode)", ln=True)
+    else:
+        pdf.cell(200, 7, txt=" - Live PubChem data unavailable (Offline mode)", ln=True)
 
     pdf.ln(4)
     pdf.set_font("Arial", 'B', 12)
