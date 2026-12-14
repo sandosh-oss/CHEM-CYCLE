@@ -315,7 +315,7 @@ def create_pdf_report(inputs, top_method, chem_props):
     pdf.cell(200, 7, txt=f"   - Estimated Energy Required: {top_method['Batch_Energy_kWh']} kWh", ln=True)
     pdf.cell(200, 7, txt=f"   - Carbon Footprint Reduction: {top_method['Batch_CO2_Saved_kg']} kg CO2e saved", ln=True)
 
-    return pdf.output(dest="S").encode("latin-1")
+    return bytes(pdf.output())
 
 # ---------------------------------------------------------
 # 6. SIDEBAR - UNIFIED WASTE-TO-PUBCHEM INPUT PANEL
