@@ -12,12 +12,12 @@ from fpdf import FPDF
 # 1. PAGE CONFIGURATION
 # ---------------------------------------------------------
 st.set_page_config(
-    page_title="CHEM-CYCLE AI | Waste-to-Value Platform",
+    page_title="CHEM-CYCLE  | Waste-to-Value Platform",
     page_icon="🧪",
     layout="wide"
 )
 
-st.title("🧪 CHEM-CYCLE AI – Intelligent Chemical Waste-to-Value Platform")
+st.title("🧪 CHEM-CYCLE– Intelligent Chemical Waste-to-Value Platform")
 st.markdown("Waste Category -> Live PubChem Property Extraction -> AI-Driven Separation & Reuse Recommendation.")
 
 # ---------------------------------------------------------
